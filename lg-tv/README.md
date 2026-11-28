@@ -21,7 +21,7 @@ API request and reply while a command runs.
    *Wi-Fi Connection* (or *Wired*) → **Advanced Wi-Fi Settings**. Write down the IP.
 2. **Allow control:** **General → Devices → External Devices → TV On With Mobile**
    → turn on *Turn on via Wi-Fi*. If your menu has **LG Connect Apps**, turn it on too.
-3. On the computer:
+3. On the computer (needs **Python 3.12 or newer**; on Windows use `py -3.13` in place of `python3`):
    ```
    python3 -m pip install "aiowebostv>=0.7" yt-dlp
    python3 lgtv.py --ip <TV-IP> pair
